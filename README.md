@@ -1,4 +1,4 @@
-## Desafio Alura Latam Amigo Secreto :tw-1f381:
+## Desafio Alura Latam Amigo Secreto
 ###### Este proyecto consiste en una aplicacion que permite agregar nombres de amigos a una lista y sortear uno de forma aleatoria 
 
 <p>
